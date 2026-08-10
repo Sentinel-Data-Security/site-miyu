@@ -1,0 +1,4 @@
+- Criar HTML;
+- Criar CSS;
+- Criar JavaScript;
+- Criar Banco de Dados;
